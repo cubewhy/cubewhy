@@ -10,6 +10,8 @@ I'm a GNU/Linux 🐐/🐧 user.
 
 I'm a Linux ~~contributor~~ maintainer. Feel free to search my email in the kernel source tree :)
 
+I play maimai btw
+
 ## Contact Me
 
 > 我想抱可爱的猫娘 不是身体上的触摸 而是灵魂的碰撞
