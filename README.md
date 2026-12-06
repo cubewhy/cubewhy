@@ -10,7 +10,7 @@ I'm a GNU/Linux 🐐/🐧 user.
 
 I'm a Linux ~~contributor~~ maintainer. Feel free to search my email in the kernel source tree :)
 
-I play maimai btw
+~~I play [maimai](https://en.wikipedia.org/wiki/Maimai_(video_game_series)) btw~~
 
 ## Contact Me
 
